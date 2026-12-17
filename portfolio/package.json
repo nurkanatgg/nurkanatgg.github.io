@@ -11,6 +11,7 @@
     "next-themes": "^0.4.6",
     "react": "^19.1.0",
     "react-dom": "^19.1.0",
+    "sharp": "^0.35.5",
     "tailwind-merge": "^3.2.0"
   },
   "devDependencies": {
@@ -23,6 +24,7 @@
   },
   "scripts": {
     "build": "next build --webpack",
-    "export": "next export"
+    "export": "next export",
+    "prebuild": "node scripts/wallpapers.mjs"
   }
 }

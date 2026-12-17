@@ -184,7 +184,7 @@ export default function Home() {
           </motion.div>
 
           {/* Desktop Navigation */}
-          <nav className="hidden md:flex space-x-8">
+          <nav className="hidden lg:flex space-x-6">
             {NAV_SECTIONS.map((item) => (
               <motion.button
                 key={item}
@@ -208,6 +208,9 @@ export default function Home() {
             >
               Blog
             </motion.button>
+            <a href="/wallpapers/" className="flex items-center text-sm font-medium text-gray-600 dark:text-gray-300 hover:text-teal-600 dark:hover:text-teal-400">
+              Wallpapers
+            </a>
             <button
               onClick={toggleTheme}
               className="p-2 rounded-full bg-gray-100 dark:bg-gray-700 text-gray-800 dark:text-gray-200"
@@ -218,7 +221,7 @@ export default function Home() {
           </nav>
 
           {/* Mobile Menu Button */}
-          <div className="md:hidden flex items-center">
+          <div className="lg:hidden flex items-center">
             <button
               onClick={toggleTheme}
               className="p-2 mr-2 rounded-full bg-gray-100 dark:bg-gray-700 text-gray-800 dark:text-gray-200"
@@ -243,7 +246,7 @@ export default function Home() {
               initial={{ opacity: 0, height: 0 }}
               animate={{ opacity: 1, height: "auto" }}
               exit={{ opacity: 0, height: 0 }}
-              className="md:hidden bg-white dark:bg-gray-800 border-t dark:border-gray-700"
+              className="lg:hidden bg-white dark:bg-gray-800 border-t dark:border-gray-700"
             >
               <div className="container mx-auto px-4 py-2">
                 <div className="flex flex-col space-y-3 py-3">
@@ -266,6 +269,9 @@ export default function Home() {
                   >
                     Blog
                   </button>
+                  <a href="/wallpapers/" className="text-center text-sm font-medium py-2 px-3 rounded-md text-gray-600 dark:text-gray-300 hover:bg-gray-100 dark:hover:bg-gray-700">
+                    Wallpapers
+                  </a>
                 </div>
               </div>
             </motion.div>

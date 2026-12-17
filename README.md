@@ -7,7 +7,18 @@ The site is two projects built together and deployed to GitHub Pages:
 | Path | Stack | Served at |
 |------|-------|-----------|
 | `portfolio/` | Next.js (static export) | `/` — landing page |
+| `portfolio/app/wallpapers/` | Next.js (static export) | [`/wallpapers/`](https://nurkanat.gg/wallpapers/) — gallery and PNG downloads |
 | `blog/` | Hugo (PaperMod theme) | `/blog` — blog & articles |
+
+## Wallpapers
+
+Each portfolio build reads the public [wallpapers repository](https://github.com/nurkanatgg/wallpapers)
+on `main`. Add lowercase, hyphenated PNG filenames in `desktop/` and `mobile/`.
+The daily Pages build picks them up automatically. For an immediate update, run the Pages workflow manually.
+
+The prebuild script generates WebP previews and stages the original PNGs and license in
+`portfolio/public/wallpaper-files/`. These files stay out of Git. To use a local checkout,
+run `WALLPAPERS_DIR=/path/to/wallpapers npm run build` from `portfolio/`.
 
 ## Résumé
 

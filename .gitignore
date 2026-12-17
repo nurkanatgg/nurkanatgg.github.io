@@ -26,3 +26,6 @@ blog/resources/_gen/
 npm-debug.log*
 yarn-debug.log*
 pnpm-debug.log*
+
+# Generated wallpaper previews and full-resolution downloads
+portfolio/public/wallpaper-files/
