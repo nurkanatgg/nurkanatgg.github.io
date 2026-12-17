@@ -58,8 +58,10 @@ export default function Gallery(collection: Record<Format, string[]>) {
           <div>
             <h1 className="text-4xl font-bold tracking-tight sm:text-5xl">Wallpapers</h1>
             <p className="mt-3 text-gray-600 dark:text-gray-300">
-              Free to download and share under the{" "}
-              <a className="text-teal-700 underline underline-offset-4 dark:text-teal-300" href="/wallpaper-files/LICENSE.txt">MIT license</a>.
+              Free to use and adapt under{" "}
+              <a className="text-teal-700 underline underline-offset-4 dark:text-teal-300"
+                href="https://creativecommons.org/licenses/by/4.0/" rel="license">CC BY 4.0</a>.
+              {" "}When sharing, credit Nurkanat Baisenkul and note any changes.
             </p>
           </div>
           <div className="flex rounded-xl bg-gray-100 p-1 dark:bg-gray-800" role="group" aria-label="Wallpaper format">
@@ -96,7 +98,12 @@ export default function Gallery(collection: Record<Format, string[]>) {
           ))}
         </ul>
         <footer className="mt-10 flex flex-wrap justify-between gap-3 border-t border-gray-200 py-7 text-sm text-gray-600 dark:border-gray-700 dark:text-gray-300">
-          <span>© Nurkanat Baisenkul</span>
+          <span>
+            Wallpapers © 2026 Nurkanat Baisenkul ·{" "}
+            <a className={`underline underline-offset-4 ${hover}`} href="/wallpaper-files/LICENSE.txt">
+              License and attribution
+            </a>
+          </span>
           <a className={`flex items-center gap-2 ${hover}`} href="https://github.com/nurkanatgg/wallpapers">
             <Github size={17} /> Wallpapers on GitHub
           </a>
